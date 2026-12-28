@@ -18,7 +18,7 @@
     <img src="./assets/linkedin-badge.svg" height="28" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:abdallaahmed01010@gmail.com">
     <img src="https://img.shields.io/badge/Email-Let%27s%20Connect-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0D1117" height="28" alt="Email" />
   </a>
   &nbsp;
@@ -108,7 +108,7 @@
 ### `// Tech Stack`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv,flask,postgres,supabase,sqlite,docker,linux,git,githubactions,js,c,raspberrypi&perline=8" alt="Core Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv,flask,postgres,supabase,sqlite,docker,linux,git,githubactions,js,c,raspberrypi,vscode&perline=8" alt="Core Tech Stack" />
 </div>
 
 <br/>
