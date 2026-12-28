@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72">
+  <defs>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#0F2942" />
+      <stop offset="100%" stop-color="#0C4A6E" />
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="1200" height="72" rx="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="72" fill="url(#fGrad)" />
+    <path d="M0,26 C300,62 620,-6 920,34 C1060,52 1140,28 1200,22 L1200,72 L0,72 Z" fill="#0284C7" opacity="0.24" />
+    <path d="M0,44 C280,16 640,66 960,30 C1080,18 1150,36 1200,42 L1200,72 L0,72 Z" fill="#38BDF8" opacity="0.16" />
+  </g>
+</svg>
