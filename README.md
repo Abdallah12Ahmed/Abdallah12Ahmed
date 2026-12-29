@@ -25,13 +25,45 @@
   <img src="https://img.shields.io/badge/Cairo%2C%20Egypt-GMT%2B2-161B22?style=for-the-badge&logo=googlemaps&logoColor=38BDF8&labelColor=0D1117" height="28" alt="Location" />
 </div>
 
+<!-- Quick Jump Navigation -->
+<p align="center">
+  <br/>
+  <a href="#about-me">About</a> &nbsp;•&nbsp;
+  <a href="#featured-projects">Projects</a> &nbsp;•&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;•&nbsp;
+  <a href="#milestones-recognition">Milestones &amp; Research</a>
+</p>
+
 <br/>
 
 ---
 
+<a id="about-me"></a>
 ### `// About Me`
 
 > Computer & Control Engineering graduate specializing in **Applied AI, Computer Vision, and Python Automation**. I engineer production-minded systems that bridge models and real-world workflows — from **offline Hybrid RAG assistants** for enterprise ERPs and **structured-output AI agents**, to **real-time Edge AI pipelines** running on NVIDIA Jetson, alongside hands-on experience in **LLM evaluation (RLHF)**.
+
+<!-- Executive Impact Snapshot -->
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <h3>Top 10 · IEEE</h3>
+      <sub>IC-ESI'2026 Competition &amp; Co-Authored Paper</sub>
+    </td>
+    <td width="25%" align="center">
+      <h3>96.16% Acc</h3>
+      <sub>Deepfake Spatiotemporal Video Classifier</sub>
+    </td>
+    <td width="25%" align="center">
+      <h3>Edge → Cloud</h3>
+      <sub>Jetson TensorRT, Flask PWAs &amp; Serverless Agents</sub>
+    </td>
+    <td width="25%" align="center">
+      <h3>Enterprise AI</h3>
+      <sub>Offline Hybrid RAG &amp; ERP Workflow Automation</sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -41,11 +73,11 @@
     </td>
     <td width="33%" valign="top">
       <strong>Computer Vision &amp; Edge AI</strong><br/>
-      Real-time <code>YOLOv8</code> detection over <code>GStreamer</code> RTSP/UDP on <code>NVIDIA Jetson</code>, OpenCV automation, and spatiotemporal video classification.
+      Real-time <code>YOLOv8</code> detection &amp; pose cues over <code>GStreamer</code> RTSP/UDP on <code>NVIDIA Jetson</code>, OpenCV automation, and spatiotemporal video classification.
     </td>
     <td width="33%" valign="top">
       <strong>Backend &amp; ERP Automation</strong><br/>
-      Full-stack Python web apps (<code>Flask</code>), REST APIs, serverless <code>GitHub Actions</code> pipelines, <code>n8n</code> workflows, and Telegram bots.
+      Full-stack Python web apps &amp; PWAs (<code>Flask</code>), REST APIs, serverless <code>GitHub Actions</code> pipelines, <code>n8n</code> workflows, and Telegram bots.
     </td>
   </tr>
 </table>
@@ -54,6 +86,7 @@
 
 ---
 
+<a id="featured-projects"></a>
 ### `// Featured Projects`
 
 <table>
@@ -73,30 +106,30 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/Abdallah12Ahmed/ai-search-rescue-hexacopter">AI Search-and-Rescue Hexacopter</a> &nbsp;<code>Edge AI</code></h4>
+      Autonomous rescue drone integrating <strong>Pixhawk</strong> + <strong>NVIDIA Jetson Nano</strong> with real-time <code>YOLOv8x</code> detection, pose distress cues, and <code>TensorRT</code> / <code>GStreamer</code> offloading — <strong>Top 10 at IEEE IC-ESI'2026</strong> (<a href="https://drive.google.com/file/d/1q-Ladc2O2k-XRfYsdzU7XPWFVJsPUhu_/view?usp=sharing" target="_blank">▶ Flight Demo</a>).
+      <br/><br/>
+      <code>YOLOv8x</code> <code>NVIDIA Jetson</code> <code>TensorRT</code> <code>Pixhawk</code> <code>GStreamer</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Abdallah12Ahmed/personal-finance-tracker">Personal Finance &amp; Budget Tracker</a> &nbsp;<code>Full-Stack · PWA</code></h4>
+      Self-hosted, installable multi-wallet web app featuring smart daily caps, category budgets, recurring bills, partial debt tracking, salted PIN lock, and <code>PNG / PDF / CSV</code> exports.
+      <br/><br/>
+      <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>Chart.js</code> <code>PWA</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/Abdallah12Ahmed/whatsapp-screenshot-cropper-bot">WhatsApp Screenshot Cropper Bot</a> &nbsp;<code>Open Source</code></h4>
       Async Telegram bot using <strong>bottom-anchored geometric calibration</strong> in headless OpenCV to slice chat-list screenshots with isolated per-request cleanup.
       <br/><br/>
       <code>Python</code> <code>OpenCV</code> <code>Telegram Bot API</code> <code>Async</code>
     </td>
     <td width="50%" valign="top">
-      <h4>AI Search-and-Rescue Hexacopter &nbsp;<code>Edge AI</code></h4>
-      Autonomous rescue drone integrating <strong>Pixhawk</strong> + <strong>NVIDIA Jetson Nano</strong> with real-time <code>YOLOv8</code> inference over <code>GStreamer</code> RTSP/UDP — <strong>Top 10 at IEEE IC-ESI'2026</strong>.
-      <br/><br/>
-      <code>YOLOv8</code> <code>NVIDIA Jetson</code> <code>Pixhawk</code> <code>GStreamer</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h4>Enterprise AI &amp; ERP Automation &nbsp;<code>Enterprise</code></h4>
       Internal <code>Flask</code> &amp; <code>Ollama</code> suite featuring an offline Hybrid RAG report navigator, automated XML diff tooling, and a live ERP issue-tracking dashboard.
       <br/><br/>
       <code>Ollama</code> <code>Hybrid RAG</code> <code>BM25</code> <code>Flask</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Personal Finance &amp; Budget Tracker &nbsp;<code>Full-Stack</code></h4>
-      Multi-wallet web application featuring category budgets, recurring bills, partial debt tracking, PIN privacy lock, and <code>PDF / PNG / CSV</code> exports.
-      <br/><br/>
-      <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>JavaScript</code>
     </td>
   </tr>
 </table>
@@ -105,6 +138,7 @@
 
 ---
 
+<a id="tech-stack"></a>
 ### `// Tech Stack`
 
 <div align="center">
@@ -115,6 +149,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/YOLOv8-161B22?style=flat-square&logo=ultralytics&logoColor=38BDF8" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/TensorRT-161B22?style=flat-square&logo=nvidia&logoColor=76B900" alt="TensorRT" />
   <img src="https://img.shields.io/badge/Ollama-161B22?style=flat-square&logo=ollama&logoColor=F8FAFC" alt="Ollama" />
   <img src="https://img.shields.io/badge/Hybrid_RAG_(BM25)-161B22?style=flat-square&logo=databricks&logoColor=38BDF8" alt="Hybrid RAG" />
   <img src="https://img.shields.io/badge/Gemini_API-161B22?style=flat-square&logo=googlegemini&logoColor=4285F4" alt="Gemini API" />
@@ -130,12 +165,16 @@
 
 ---
 
-### `// Milestones & Recognition`
+<a id="milestones-recognition"></a>
+### `// Milestones & Research`
 
-* **Top 10 Finalist — IEEE IC-ESI'2026:** Led the AI Search-and-Rescue Hexacopter team at the International Competition for Smart Environmental Innovations.
-* **ML Cohort Team Lead & Event Co-Organizer — DEPI:** Digital Egypt Pioneers Initiative (Microsoft Machine Learning Engineer Track).
-* **Global Consumer Intelligence — The University of Tokyo:** Completed the 14-week applied Data Science & ML program at Matsuo-Iwasawa Lab.
-* **Embedded & IoT Distinction:** **Top 3 Capstone Project** at Samsung Innovation Campus & **98% Score** in AMIT Embedded Systems Diploma.
+| Achievement | Organization / Event | Highlight |
+| :--- | :--- | :--- |
+| **Top 10 Finalist** | **IEEE IC-ESI'2026** | AI Search-and-Rescue Hexacopter at the International Competition for Smart Environmental Innovations |
+| **Co-Authored Paper** | **IEEE Conference (2026)** | *"Design and Implementation of an AI-Enabled Search-and-Rescue Hexacopter with Edge Processing and Real-Time Assistance Detection"* |
+| **ML Cohort Team Lead** | **DEPI (Microsoft Track)** | Digital Egypt Pioneers Initiative — AI &amp; Data Science track lead &amp; graduation ceremony co-organizer |
+| **Global Consumer Intelligence** | **The University of Tokyo** | Completed the 14-week applied Data Science &amp; ML program hosted by Matsuo-Iwasawa Lab |
+| **Embedded &amp; IoT Distinction** | **Samsung IC &amp; AMIT** | **Top 3 Capstone Project** at Samsung Innovation Campus &amp; **98% Score** in AMIT Embedded Systems Diploma |
 
 <br/>
 
